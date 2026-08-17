@@ -1,0 +1,125 @@
+{
+  "config": {
+    "model": "gpt2",
+    "prompt": "The Eiffel Tower is in the city of",
+    "target": " Paris",
+    "top_k": 3,
+    "seed": 0
+  },
+  "metrics": {
+    "layer_names": [
+      "0_pre",
+      "1_pre",
+      "2_pre",
+      "3_pre",
+      "4_pre",
+      "5_pre",
+      "6_pre",
+      "7_pre",
+      "8_pre",
+      "9_pre",
+      "10_pre",
+      "11_pre",
+      "final_post"
+    ],
+    "top_tokens": [
+      [
+        " destro",
+        " mathemat",
+        " challeng"
+      ],
+      [
+        " the",
+        " course",
+        " a"
+      ],
+      [
+        " the",
+        " course",
+        " a"
+      ],
+      [
+        " the",
+        " course",
+        " a"
+      ],
+      [
+        " the",
+        " course",
+        " a"
+      ],
+      [
+        " the",
+        " course",
+        " La"
+      ],
+      [
+        " England",
+        " the",
+        " La"
+      ],
+      [
+        " England",
+        " southwest",
+        " La"
+      ],
+      [
+        " Ing",
+        " La",
+        " Rome"
+      ],
+      [
+        " Chicago",
+        " Rome",
+        " London"
+      ],
+      [
+        " London",
+        " Paris",
+        " Amsterdam"
+      ],
+      [
+        " London",
+        " Paris",
+        " Amsterdam"
+      ],
+      [
+        " London",
+        " Paris",
+        " Amsterdam"
+      ]
+    ],
+    "target_logit": [
+      0.5164036750793457,
+      3.700474739074707,
+      4.484280586242676,
+      6.036860942840576,
+      8.417755126953125,
+      10.35247802734375,
+      12.772995948791504,
+      15.340286254882812,
+      16.947141647338867,
+      20.326793670654297,
+      24.679683685302734,
+      19.586883544921875,
+      15.338831901550293
+    ],
+    "target_rank_1_indexed": [
+      22947,
+      5919,
+      4950,
+      2832,
+      1271,
+      768,
+      280,
+      124,
+      60,
+      9,
+      2,
+      2,
+      2
+    ]
+  },
+  "runtime_seconds": 0.5240030288696289,
+  "date": "2026-08-17T02:35:30.530511+00:00"
+}
