@@ -1,0 +1,28 @@
+[project]
+name = "circuit-lens"
+version = "0.1.0"
+description = "A small mechanistic-interpretability toolkit: logit lens, activation patching, and induction-head scoring on TransformerLens models."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sharvin Goyal", email = "sharvin.goyal3@gmail.com" }]
+dependencies = [
+    "torch",
+    "transformer-lens",
+    "numpy",
+    "matplotlib",
+    "einops",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["circuit_lens"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
