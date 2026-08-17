@@ -17,7 +17,7 @@ from dataclasses import dataclass
 from functools import partial
 
 import torch
-from transformer_lens import utils
+from transformer_lens.utilities import get_act_name
 
 
 @dataclass
@@ -123,7 +123,7 @@ def patch_residual_stream(
     recovery = torch.zeros(n_layers, seq_len)
 
     for layer in range(n_layers):
-        hook_name = utils.get_act_name("resid_pre", layer)
+        hook_name = get_act_name("resid_pre", layer)
         for pos in range(seq_len):
             hook = partial(_patch_resid_pos, clean_cache=clean_cache, pos=pos)
             patched_logits = run_with_patch(model, corrupted_tokens, hook_name, hook)
@@ -170,7 +170,7 @@ def patch_attn_head_z(
     recovery = torch.zeros(n_layers, n_heads)
 
     for layer in range(n_layers):
-        hook_name = utils.get_act_name("z", layer)
+        hook_name = get_act_name("z", layer)
         for head in range(n_heads):
             hook = partial(_patch_head_z, clean_cache=clean_cache, head=head)
             patched_logits = run_with_patch(model, corrupted_tokens, hook_name, hook)

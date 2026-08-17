@@ -1,6 +1,6 @@
 import pytest
 import torch
-from transformer_lens import utils
+from transformer_lens.utilities import get_act_name
 
 from circuit_lens import (
     logit_diff,
@@ -41,7 +41,7 @@ def test_full_layer0_patch_restores_clean_logits(tiny_model):
     clean_tokens, corrupted_tokens, _, _ = _setup(tiny_model)
     clean_logits, clean_cache = tiny_model.run_with_cache(clean_tokens)
 
-    hook_name = utils.get_act_name("resid_pre", 0)
+    hook_name = get_act_name("resid_pre", 0)
 
     def patch_all(act, hook):
         return clean_cache[hook.name]
