@@ -15,7 +15,7 @@ seed 0) and are stored, with full configs and runtimes, as JSON in
 ## Install
 
 ```powershell
-git clone <this repo>
+git clone https://github.com/Sharvin-coder/circuit-lens.git
 cd circuit-lens
 uv venv --python 3.11 .venv
 uv pip install --python .venv\Scripts\python.exe -e .
